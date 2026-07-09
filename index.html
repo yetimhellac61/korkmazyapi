@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="tr" class="scroll-smooth">
 <head>
@@ -6,7 +7,7 @@
   <title>Korkmaz Yapı | Minimalist & Güvenilir Mimari</title>
   
   <!-- Dinamik SVG Favicon (Yüklediğiniz Logodan Türetilmiştir) -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120' fill='none' stroke='%23d4af37' stroke-width='6' stroke-linecap='round'><path d='M 35,22 L 35,70 C 35,78 29,80 21,82 L 31,85 M 45,27 L 45,88 M 55,32 L 55,94 M 55,56 L 85,26 M 65,61 L 95,31 M 75,66 L 105,36 M 55,66 L 85,96 M 65,61 L 95,91 M 75,56 L 105,86'/></svg>">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120' fill='none' stroke='%23ae8457' stroke-width='6' stroke-linecap='round'><path d='M 35,22 L 35,70 C 35,78 29,80 21,82 L 31,85 M 45,27 L 45,88 M 55,32 L 55,94 M 55,56 L 85,26 M 65,61 L 95,31 M 75,66 L 105,36 M 55,66 L 85,96 M 65,61 L 95,91 M 75,56 L 105,86'/></svg>">
   
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -74,12 +75,13 @@
 
     /* Custom overlay gradient for modern aesthetics */
     .hero-gradient {
-      background: linear-gradient(180deg, rgba(15,15,17,0.4) 0%, rgba(15,15,17,0.95) 100%);
+      background: linear-gradient(180deg, rgba(15,15,17,0.3) 0%, rgba(15,15,17,0.95) 100%);
     }
   </style>
 </head>
 <body class="bg-brand-dark text-[#e4e4e7] overflow-x-hidden font-sans">
 
+  <!-- -->
   <!-- Header / Navigation Bar -->
   <header id="main-header" class="fixed top-0 left-0 w-full z-50 transition-all duration-500 py-6 px-6 lg:px-16 bg-transparent">
     <div class="max-w-7xl mx-auto flex justify-between items-center">
@@ -109,9 +111,9 @@
       <!-- Navigation Links (Desktop) -->
       <nav class="hidden md:flex space-x-12 items-center text-sm tracking-widest font-medium">
         <a href="#about" class="hover:text-brand-accent transition-colors duration-300">KURUMSAL</a>
-        <a href="#projects" class="hover:text-brand-accent transition-colors duration-300">PROJELER</a>
+        <a href="#projects" class="hover:text-brand-accent transition-colors duration-300">PROJELERİMİZ</a>
         <a href="#values" class="hover:text-brand-accent transition-colors duration-300">DEĞERLERİMİZ</a>
-        <a href="#contact" class="px-6 py-2.5 bg-transparent border border-brand-accent text-brand-accent hover:bg-brand-accent hover:text-brand-dark transition-all duration-300 rounded-sm text-xs font-semibold">İLETİŞİME GEÇ</a>
+        <a href="#contact" class="px-6 py-2.5 bg-transparent border border-brand-accent text-brand-accent hover:bg-brand-accent hover:text-brand-dark transition-all duration-300 rounded-sm text-xs font-semibold animate-pulse">BİZİMLE İLETİŞİME GEÇİN</a>
       </nav>
 
       <!-- Mobile Menu Button -->
@@ -127,31 +129,32 @@
         <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
       </button>
       <a href="#about" class="mobile-nav-link hover:text-brand-accent transition-colors">KURUMSAL</a>
-      <a href="#projects" class="mobile-nav-link hover:text-brand-accent transition-colors">PROJELER</a>
+      <a href="#projects" class="mobile-nav-link hover:text-brand-accent transition-colors">PROJELERİMİZ</a>
       <a href="#values" class="mobile-nav-link hover:text-brand-accent transition-colors">DEĞERLERİMİZ</a>
       <a href="#contact" class="mobile-nav-link px-8 py-3 bg-brand-accent text-brand-dark font-semibold tracking-wider hover:bg-white hover:text-brand-dark transition-colors duration-300 rounded-sm text-sm">İLETİŞİME GEÇ</a>
     </div>
   </header>
 
+  <!-- -->
   <!-- Hero Section -->
   <section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden bg-black">
     <!-- Background Cinematic Image (High Quality Arch Design) -->
-    <div class="absolute inset-0 bg-cover bg-center bg-no-repeat scale-105 transition-transform duration-[10000ms] ease-out opacity-65" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=2000');" id="hero-bg"></div>
+    <div class="absolute inset-0 bg-cover bg-center bg-no-repeat scale-105 transition-transform duration-[10000ms] ease-out opacity-60" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=2000');" id="hero-bg"></div>
     <div class="absolute inset-0 hero-gradient"></div>
 
     <!-- Hero Content -->
     <div class="relative z-10 max-w-5xl mx-auto text-center px-6 mt-16 animate-fade-in-up">
       <span class="text-xs lg:text-sm tracking-[0.5em] text-brand-accent font-semibold block mb-4 uppercase">27 YILLIK KÖKLÜ GÜVENCE</span>
       <h1 class="font-display font-semibold text-4xl sm:text-6xl lg:text-8xl tracking-tight text-white leading-none mb-6">
-        Mimariyi Güvenle <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-brand-accent to-brand-accent">Yeniden Tanımlıyoruz.</span>
+        Geleceğe Güvenle <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-brand-accent to-brand-accent">İmzalar Atıyoruz.</span>
       </h1>
       <p class="text-sm sm:text-base lg:text-lg max-w-2xl mx-auto text-brand-muted font-light leading-relaxed mb-10">
-        Korkmaz Yapı, çeyrek asrı aşan tecrübesiyle sağlamlığı, estetiği ve fonksiyonelliği Ankara genelinde yükselen projelerine titizlikle taşımaktadır.
+        Korkmaz Yapı, çeyrek asrı aşan tecrübesi ve sarsılmaz dürüstlük ilkesiyle, estetiği ve deprem güvenliğini Ankara’da yükselen projelerine titizlikle taşımaktadır.
       </p>
       
       <!-- CTA Action -->
       <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
-        <a href="#projects" class="w-full sm:w-auto px-8 py-4 bg-brand-accent text-brand-dark font-bold text-xs tracking-[0.2em] rounded-sm hover:bg-white hover:text-brand-dark transition-all duration-300 shadow-lg">PROJELERİMİZİ İNCELEYİN</a>
+        <a href="#projects" class="w-full sm:w-auto px-8 py-4 bg-brand-accent text-brand-dark font-bold text-xs tracking-[0.2em] rounded-sm hover:bg-white hover:text-brand-dark transition-all duration-300 shadow-lg">PROJELERİMİZİ KEŞFEDİN</a>
         <a href="#contact" class="w-full sm:w-auto px-8 py-4 bg-transparent border border-white text-white font-bold text-xs tracking-[0.2em] rounded-sm hover:bg-white hover:text-brand-dark transition-all duration-300">BİZİMLE İLETİŞİME GEÇİN</a>
       </div>
     </div>
@@ -163,6 +166,7 @@
     </div>
   </section>
 
+  <!-- -->
   <!-- About / Heritage Section -->
   <section id="about" class="py-24 lg:py-36 px-6 lg:px-16 bg-[#0f0f11] relative overflow-hidden">
     <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-24 items-center">
@@ -175,16 +179,16 @@
         </div>
         <div class="absolute -bottom-8 -right-8 bg-brand-card p-6 border border-brand-accent/10 rounded-sm hidden sm:block">
           <p class="font-display font-bold text-4xl text-brand-accent">27+</p>
-          <p class="text-[10px] tracking-widest text-brand-muted uppercase font-medium mt-1">Yıllık Tecrübe & Güven</p>
+          <p class="text-[10px] tracking-widest text-brand-muted uppercase font-medium mt-1">Yıllık Güven ve Deneyim</p>
         </div>
       </div>
 
       <!-- Right: Pure Minimal Info & Stats -->
       <div class="lg:col-span-7 flex flex-col justify-center">
-        <span class="text-xs tracking-[0.4em] text-brand-accent font-semibold mb-3 uppercase">MİRASIMIZ & GÜVENİMİZ</span>
-        <h2 class="font-display font-semibold text-3xl lg:text-5xl text-white leading-tight mb-6">Her Detayda Estetik, Her Yapıda Güvenlik.</h2>
+        <span class="text-xs tracking-[0.4em] text-brand-accent font-semibold mb-3 uppercase">HAKKIMIZDA & DEĞERLERİMİZ</span>
+        <h2 class="font-display font-semibold text-3xl lg:text-5xl text-white leading-tight mb-6">Her Detayda Sınırsız Estetik, Her Yapıda Üstün Güvenlik.</h2>
         <p class="text-brand-muted text-sm lg:text-base leading-relaxed mb-8 font-light">
-          Korkmaz Yapı olarak, 1999 yılından bugüne Ankara’da her biri referans niteliğinde prestijli projeler ürettik. Deprem yönetmeliklerine %100 uyumlu, yüksek kaliteli malzemelerle bezenmiş yaşam alanları inşa ederken; kenti güzelleştiren, modernizme değer katan binalar geliştirmeyi misyon edindik.
+          Korkmaz Yapı olarak, 1999 yılından bu yana Ankara genelinde imza attığımız her projede lüksü ve sağlamlığı tek bir potada erittik. Çeyrek asrı aşan bu yolculukta yalnızca binalar inşa etmedik; deprem yönetmeliklerine %100 uyumlu, yüksek mukavemetli C35/C40 beton sınıfları ve radye temel teknolojileri ile yarınlara sarsılmaz miraslar bıraktık. Bizim için mimari; sadece beton ve demirden ibaret değil, her detayında konforun ve güvenin soluduğu yaşayan sanat eserleridir.
         </p>
         
         <!-- Elegant Metric Block (Minimalist Grid) -->
@@ -198,8 +202,8 @@
             <p class="text-[10px] tracking-widest text-brand-muted uppercase mt-2">Mutlu Aile</p>
           </div>
           <div>
-            <h4 class="font-display font-semibold text-3xl lg:text-4xl text-white">30+</h4>
-            <p class="text-[10px] tracking-widest text-brand-muted uppercase mt-2">Prestijli Proje</p>
+            <h4 class="font-display font-semibold text-3xl lg:text-4xl text-white">12+</h4>
+            <p class="text-[10px] tracking-widest text-brand-muted uppercase mt-2">Dev Proje</p>
           </div>
         </div>
       </div>
@@ -207,6 +211,7 @@
     </div>
   </section>
 
+  <!-- -->
   <!-- Projects Portfolio Section -->
   <section id="projects" class="py-24 lg:py-36 px-6 lg:px-16 bg-black relative">
     <div class="max-w-7xl mx-auto">
@@ -214,7 +219,7 @@
       <!-- Top Title & Interactive Filter Header -->
       <div class="flex flex-col lg:flex-row lg:justify-between lg:items-end gap-8 mb-16">
         <div>
-          <span class="text-xs tracking-[0.4em] text-brand-accent font-semibold mb-3 uppercase block">ÖNE ÇIKAN ÇALIŞMALARIMIZ</span>
+          <span class="text-xs tracking-[0.4em] text-brand-accent font-semibold mb-3 uppercase block">ÖNE ÇIKAN YAŞAM ALANLARIMIZ</span>
           <h2 class="font-display font-semibold text-3xl lg:text-5xl text-white leading-tight">Yükselen Değerlerimiz</h2>
         </div>
         
@@ -229,64 +234,96 @@
       <!-- Modern Dynamic Grid of Project Cards -->
       <div id="project-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
         
-        <!-- Project Item 1: Doğu Caddesi -->
+        <!-- Project Item: Mira Konutları -->
         <div class="project-card group relative bg-brand-card overflow-hidden rounded-sm border border-white/5 transition-all duration-500 hover:border-brand-accent/40" data-category="completed">
-          <div class="relative h-[280px] sm:h-[350px] overflow-hidden">
-            <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&q=80&w=800" alt="Doğu Caddesi Konutları" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
-            <span class="absolute top-4 left-4 bg-emerald-950/85 text-emerald-300 border border-emerald-500/30 text-[9px] tracking-widest font-bold px-3 py-1.5 uppercase rounded-sm">TAMAMLANDI</span>
+          <div class="relative h-[280px] sm:h-[350px] overflow-hidden bg-[#1f1f23]">
+            <img src="mira-konutları.jpg" alt="Mira Konutları Giriş" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+            <span class="absolute top-4 left-4 bg-emerald-950/85 text-emerald-300 border border-emerald-500/30 text-[9px] tracking-widest font-bold px-3 py-1.5 uppercase rounded-sm">2018'DE TAMAMLANDI</span>
           </div>
           <div class="p-6">
-            <span class="text-[10px] tracking-widest text-brand-accent uppercase font-medium">LÜKS KONUT</span>
+            <span class="text-[10px] tracking-widest text-brand-accent uppercase font-medium">LÜKS KONUT & ESTETİK GİRİŞ</span>
+            <h3 class="font-display font-semibold text-lg lg:text-xl text-white mt-1 mb-3">Mira Konutları</h3>
+            <p class="text-xs text-brand-muted leading-relaxed mb-6">Altın oranlı tavan mimarisi ve lüks resepsiyon karşılamasıyla Ankara'da modern şehircilik anlayışını taçlandırdığımız ikonik yapımız.</p>
+            <button onclick="openProjectModal('mirakonut')" class="text-xs tracking-[0.2em] font-bold text-white group-hover:text-brand-accent flex items-center transition-colors">
+              DETAYLARI İNCELE <i class="fa-solid fa-arrow-right ml-2 text-[10px]"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Project Item: Haskent Sitesi -->
+        <div class="project-card group relative bg-brand-card overflow-hidden rounded-sm border border-white/5 transition-all duration-500 hover:border-brand-accent/40" data-category="completed">
+          <div class="relative h-[280px] sm:h-[350px] overflow-hidden bg-[#1f1f23]">
+            <img src="haskent-sitesi.jpg.jpg" alt="Haskent Sitesi Lobi" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+            <span class="absolute top-4 left-4 bg-emerald-950/85 text-emerald-300 border border-emerald-500/30 text-[9px] tracking-widest font-bold px-3 py-1.5 uppercase rounded-sm">2018'DE TAMAMLANDI</span>
+          </div>
+          <div class="p-6">
+            <span class="text-[10px] tracking-widest text-brand-accent uppercase font-medium">PRESTİJLİ LOBİ & YAŞAM ALANI</span>
+            <h3 class="font-display font-semibold text-lg lg:text-xl text-white mt-1 mb-3">Haskent Sitesi</h3>
+            <p class="text-xs text-brand-muted leading-relaxed mb-6">Mermer işçilikli geniş resepsiyonu, özenli çevre peyzajı ve güven telkin eden modern yönetici lobisiyle tasarlanmış eşsiz bir yuva.</p>
+            <button onclick="openProjectModal('haskent')" class="text-xs tracking-[0.2em] font-bold text-white group-hover:text-brand-accent flex items-center transition-colors">
+              DETAYLARI İNCELE <i class="fa-solid fa-arrow-right ml-2 text-[10px]"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Project Item: Doğu Caddesi -->
+        <div class="project-card group relative bg-brand-card overflow-hidden rounded-sm border border-white/5 transition-all duration-500 hover:border-brand-accent/40" data-category="completed">
+          <div class="relative h-[280px] sm:h-[350px] overflow-hidden bg-[#1f1f23]">
+            <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&q=80&w=800" alt="Doğu Caddesi Evleri" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+            <span class="absolute top-4 left-4 bg-emerald-950/85 text-emerald-300 border border-emerald-500/30 text-[9px] tracking-widest font-bold px-3 py-1.5 uppercase rounded-sm">2023'TE TAMAMLANDI</span>
+          </div>
+          <div class="p-6">
+            <span class="text-[10px] tracking-widest text-brand-accent uppercase font-medium">PRESTİJLİ KONUT BLOKLARI</span>
             <h3 class="font-display font-semibold text-lg lg:text-xl text-white mt-1 mb-3">Doğu Caddesi Evleri</h3>
-            <p class="text-xs text-brand-muted leading-relaxed mb-6">Estetik ve güvenliği modern mimariyle buluşturan Doğu Caddesi sakinlerine huzurlu bir yaşam sunuyor.</p>
+            <p class="text-xs text-brand-muted leading-relaxed mb-6">Yüksek yapı standartları, her pencereden süzülen gün ışığı ve aileniz için titizlikle hesaplanmış ferah oturum planları.</p>
             <button onclick="openProjectModal('dogucaddesi')" class="text-xs tracking-[0.2em] font-bold text-white group-hover:text-brand-accent flex items-center transition-colors">
               DETAYLARI İNCELE <i class="fa-solid fa-arrow-right ml-2 text-[10px]"></i>
             </button>
           </div>
         </div>
 
-        <!-- Project Item 2: Vadi Aktepe -->
+        <!-- Project Item: Vadi Aktepe -->
         <div class="project-card group relative bg-brand-card overflow-hidden rounded-sm border border-white/5 transition-all duration-500 hover:border-brand-accent/40" data-category="completed">
-          <div class="relative h-[280px] sm:h-[350px] overflow-hidden">
+          <div class="relative h-[280px] sm:h-[350px] overflow-hidden bg-[#1f1f23]">
             <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=800" alt="Vadi Aktepe Evleri" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
-            <span class="absolute top-4 left-4 bg-emerald-950/85 text-emerald-300 border border-emerald-500/30 text-[9px] tracking-widest font-bold px-3 py-1.5 uppercase rounded-sm">TAMAMLANDI</span>
+            <span class="absolute top-4 left-4 bg-emerald-950/85 text-emerald-300 border border-emerald-500/30 text-[9px] tracking-widest font-bold px-3 py-1.5 uppercase rounded-sm">2023'TE TAMAMLANDI</span>
           </div>
           <div class="p-6">
-            <span class="text-[10px] tracking-widest text-brand-accent uppercase font-medium">REZİDANS & YAŞAM</span>
+            <span class="text-[10px] tracking-widest text-brand-accent uppercase font-medium">REZİDANS & DİNGİN YAŞAM</span>
             <h3 class="font-display font-semibold text-lg lg:text-xl text-white mt-1 mb-3">Vadi Aktepe Projesi</h3>
-            <p class="text-xs text-brand-muted leading-relaxed mb-6">Manzarası ve devasa peyzaj alanı ile doğanın kucağında yüksek standartlarda bir yaşam alanı.</p>
+            <p class="text-xs text-brand-muted leading-relaxed mb-6">Şehrin karmaşasından uzak, yeşil rekreasyon koridorlarıyla donatılmış, yüksek kat konforuna sahip modern rezidans projesi.</p>
             <button onclick="openProjectModal('vadiaktepe')" class="text-xs tracking-[0.2em] font-bold text-white group-hover:text-brand-accent flex items-center transition-colors">
               DETAYLARI İNCELE <i class="fa-solid fa-arrow-right ml-2 text-[10px]"></i>
             </button>
           </div>
         </div>
 
-        <!-- Project Item 3: Ayçiçek Sitesi -->
+        <!-- Project Item: Ayçiçek Sitesi -->
         <div class="project-card group relative bg-brand-card overflow-hidden rounded-sm border border-white/5 transition-all duration-500 hover:border-brand-accent/40" data-category="completed">
-          <div class="relative h-[280px] sm:h-[350px] overflow-hidden">
+          <div class="relative h-[280px] sm:h-[350px] overflow-hidden bg-[#1f1f23]">
             <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&q=80&w=800" alt="Ayçiçek Sitesi" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
-            <span class="absolute top-4 left-4 bg-emerald-950/85 text-emerald-300 border border-emerald-500/30 text-[9px] tracking-widest font-bold px-3 py-1.5 uppercase rounded-sm">TAMAMLANDI</span>
+            <span class="absolute top-4 left-4 bg-emerald-950/85 text-emerald-300 border border-emerald-500/30 text-[9px] tracking-widest font-bold px-3 py-1.5 uppercase rounded-sm">2022'DE TAMAMLANDI</span>
           </div>
           <div class="p-6">
-            <span class="text-[10px] tracking-widest text-brand-accent uppercase font-medium">AİLE ODAKLI SİTE</span>
+            <span class="text-[10px] tracking-widest text-brand-accent uppercase font-medium">AİLE ODAKLI SİTE SAKİNLİĞİ</span>
             <h3 class="font-display font-semibold text-lg lg:text-xl text-white mt-1 mb-3">Ayçiçek Konakları</h3>
-            <p class="text-xs text-brand-muted leading-relaxed mb-6">Şehrin kalbinde, tüm ulaşım akslarına yakın, geniş oyun alanları ve üstün güvenlik altyapısı.</p>
+            <p class="text-xs text-brand-muted leading-relaxed mb-6">Depreme sarsılmaz dayanıklılıkla inşa edilen, geniş peyzaj alanları ve çocuk oyun alanlarıyla donatılmış huzurlu site kompleksi.</p>
             <button onclick="openProjectModal('aycicek')" class="text-xs tracking-[0.2em] font-bold text-white group-hover:text-brand-accent flex items-center transition-colors">
               DETAYLARI İNCELE <i class="fa-solid fa-arrow-right ml-2 text-[10px]"></i>
             </button>
           </div>
         </div>
 
-        <!-- Project Item 4: Korkmaz Prestij -->
+        <!-- Project Item: Korkmaz Prestij -->
         <div class="project-card group relative bg-brand-card overflow-hidden rounded-sm border border-white/5 transition-all duration-500 hover:border-brand-accent/40" data-category="ongoing">
-          <div class="relative h-[280px] sm:h-[350px] overflow-hidden">
+          <div class="relative h-[280px] sm:h-[350px] overflow-hidden bg-[#1f1f23]">
             <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=80&w=800" alt="Korkmaz Prestij" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
-            <span class="absolute top-4 left-4 bg-amber-950/85 text-amber-300 border border-amber-500/30 text-[9px] tracking-widest font-bold px-3 py-1.5 uppercase rounded-sm">DEVAM EDİYOR</span>
+            <span class="absolute top-4 left-4 bg-amber-950/85 text-amber-300 border border-amber-500/30 text-[9px] tracking-widest font-bold px-3 py-1.5 uppercase rounded-sm">DEVAM EDİYOR (2027)</span>
           </div>
           <div class="p-6">
             <span class="text-[10px] tracking-widest text-brand-accent uppercase font-medium">YENİ PRESTİJLİ PROJE</span>
             <h3 class="font-display font-semibold text-lg lg:text-xl text-white mt-1 mb-3">Korkmaz Prestij Konutları</h3>
-            <p class="text-xs text-brand-muted leading-relaxed mb-6">Ankara'nın gelişmekte olan bölgesinde lüksün ve estetiğin çıtasını yükseltecek prestij projesi.</p>
+            <p class="text-xs text-brand-muted leading-relaxed mb-6">Yarının akıllı teknolojilerini, sürdürülebilir mimari ve yeşil enerji entegrasyonuyla geleceğe taşıyan eşsiz bir vizyon.</p>
             <button onclick="openProjectModal('korkmazprestij')" class="text-xs tracking-[0.2em] font-bold text-white group-hover:text-brand-accent flex items-center transition-colors">
               DETAYLARI İNCELE <i class="fa-solid fa-arrow-right ml-2 text-[10px]"></i>
             </button>
@@ -297,6 +334,7 @@
     </div>
   </section>
 
+  <!-- -->
   <!-- Project Detail Modal System -->
   <div id="project-modal" class="fixed inset-0 bg-black/95 z-50 hidden opacity-0 transition-opacity duration-300 flex items-center justify-center p-4">
     <div class="bg-brand-card w-full max-w-5xl rounded-sm border border-white/10 overflow-y-auto max-h-[90vh] shadow-2xl relative">
@@ -330,7 +368,7 @@
             <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
           </div>
           <h3 class="font-display font-semibold text-xl text-white mb-4">Lüks & Fonksiyonel Mimari</h3>
-          <p class="text-xs lg:text-sm text-brand-muted leading-relaxed">Projelerimizde estetik görünüm ile kullanım kolaylığını birleştiriyoruz. Işık alan pencereler, pratik yerleşim planları ve premium malzemeler tasarımımızın çekirdeğidir.</p>
+          <p class="text-xs lg:text-sm text-brand-muted leading-relaxed">Projelerimizde estetik görünüm ile kullanım kolaylığını birleştiriyoruz. Geniş pencereler, pratik ve verimli yerleşim planları ile premium malzemeler her tasarımımızın çekirdeğidir.</p>
         </div>
 
         <!-- Value Item 2 -->
@@ -339,7 +377,7 @@
             <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
           </div>
           <h3 class="font-display font-semibold text-xl text-white mb-4">Üst Düzey Deprem Güvenliği</h3>
-          <p class="text-xs lg:text-sm text-brand-muted leading-relaxed">Modern mühendislik çözümleri, zemin etütleri ve yüksek dayanımlı beton (C35/C40) ile yapı güvenliğinizi en yüksek önceliğimiz yapıyoruz.</p>
+          <p class="text-xs lg:text-sm text-brand-muted leading-relaxed">Modern mühendislik çözümleri, zemin etütleri, radye jeneral temel sistemleri ve yüksek dayanımlı beton sınıfları ile yapı güvenliğini her zaman en yüksek önceliğimiz yapıyoruz.</p>
         </div>
 
         <!-- Value Item 3 -->
@@ -347,32 +385,33 @@
           <div class="text-brand-accent mb-6">
             <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
           </div>
-          <h3 class="font-display font-semibold text-xl text-white mb-4">Adil Fiyat & Yatırım Değeri</h3>
-          <p class="text-xs lg:text-sm text-brand-muted leading-relaxed">Ödediğiniz her kuruşun karşılığını fazlasıyla alacağınız, zamanla değerini katlayan prestijli yaşam alanlarını şeffaf maliyet politikalarıyla sunuyoruz.</p>
+          <h3 class="font-display font-semibold text-xl text-white mb-4">Şeffaf Süreç & Yatırım Değeri</h3>
+          <p class="text-xs lg:text-sm text-brand-muted leading-relaxed">Yıllar geçse de değerini katlayarak koruyan, birinci sınıf işçilikle yükselmiş prestijli yaşam alanlarını şeffaf maliyet politikaları ve tam vaktinde teslim sözümüzle sunuyoruz.</p>
         </div>
 
       </div>
     </div>
   </section>
 
+  <!-- -->
   <!-- Contact Section with Custom Toast Status -->
   <section id="contact" class="py-24 lg:py-36 px-6 lg:px-16 bg-black relative">
     <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-24">
       
       <!-- Left: Contact Details and Brand Statement -->
       <div class="lg:col-span-5 flex flex-col justify-center">
-        <span class="text-xs tracking-[0.4em] text-brand-accent font-semibold mb-3 uppercase">İLETİŞİM</span>
-        <h2 class="font-display font-semibold text-3xl lg:text-5xl text-white leading-tight mb-8">Hayallerinizi Birlikte Planlayalım.</h2>
+        <span class="text-xs tracking-[0.4em] text-brand-accent font-semibold mb-3 uppercase">İLETİŞİM BİLGİLERİ</span>
+        <h2 class="font-display font-semibold text-3xl lg:text-5xl text-white leading-tight mb-8">Hayallerinizi ve Geleceği Birlikte Planlayalım.</h2>
         <p class="text-brand-muted text-sm lg:text-base leading-relaxed mb-10 font-light">
-          Projelerimiz hakkında detaylı bilgi, kat planları, fiyat teklifi veya kişisel bir görüşme randevusu için formumuzu doldurabilir, ya da doğrudan Ankara bölge ofisimizi ziyaret edebilirsiniz.
+          Ankara genelindeki projelerimiz, güncel lansman fiyatlarımız veya kişisel bir görüşme randevusu için formumuzu doldurabilir, ya da doğrudan merkez ofisimizi ziyaret edebilirsiniz.
         </p>
 
         <div class="space-y-6 text-sm">
           <div class="flex items-start space-x-4">
             <div class="text-brand-accent mt-1"><i class="fa-solid fa-location-dot text-lg"></i></div>
             <div>
-              <h4 class="font-semibold text-white">Ankara Merkez Ofis</h4>
-              <p class="text-brand-muted text-xs mt-1">Güneşevler Mh. Altındağ, Ankara</p>
+              <h4 class="font-semibold text-white">Merkez Ofis</h4>
+              <p class="text-brand-muted text-xs mt-1">Yıldıztepe Mahallesi 184. Sk. No:1/A, Altındağ / Ankara</p>
             </div>
           </div>
 
@@ -380,7 +419,7 @@
             <div class="text-brand-accent mt-1"><i class="fa-solid fa-phone text-lg"></i></div>
             <div>
               <h4 class="font-semibold text-white">Telefon & GSM</h4>
-              <p class="text-brand-muted text-xs mt-1">+90 543 875 18 19</p>
+              <p class="text-brand-muted text-xs mt-1">0 (543) 875 18 19</p>
             </div>
           </div>
 
@@ -423,7 +462,7 @@
           </button>
         </form>
 
-        <!-- Dynamic Form Success Popup Overlay (Instead of alert) -->
+        <!-- Dynamic Form Success Popup Overlay -->
         <div id="form-success-toast" class="absolute inset-0 bg-[#16161a] rounded-sm z-10 flex flex-col items-center justify-center p-8 hidden opacity-0 transition-opacity duration-500">
           <div class="w-16 h-16 bg-brand-accent/10 border border-brand-accent rounded-full flex items-center justify-center text-brand-accent text-2xl mb-6">
             <i class="fa-solid fa-check"></i>
@@ -437,6 +476,7 @@
     </div>
   </section>
 
+  <!-- -->
   <!-- Footer section -->
   <footer class="bg-brand-dark border-t border-white/5 py-12 px-6 lg:px-16 text-xs text-brand-muted">
     <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
@@ -466,7 +506,7 @@
       <!-- Quick Nav -->
       <div class="flex space-x-8 tracking-wider">
         <a href="#about" class="hover:text-brand-accent transition-colors">KURUMSAL</a>
-        <a href="#projects" class="hover:text-brand-accent transition-colors">PROJELER</a>
+        <a href="#projects" class="hover:text-brand-accent transition-colors">PROJELERİMİZ</a>
         <a href="#values" class="hover:text-brand-accent transition-colors">DEĞERLERİMİZ</a>
         <a href="#contact" class="hover:text-brand-accent transition-colors">İLETİŞİM</a>
       </div>
@@ -479,6 +519,7 @@
     </div>
   </footer>
 
+  <!-- -->
   <!-- Page Interactive Scripts & Modals Handling -->
   <script>
     // Header background change on scroll
@@ -510,19 +551,49 @@
     closeDrawerBtn.addEventListener('click', closeDrawer);
     mobileNavLinks.forEach(link => link.addEventListener('click', closeDrawer));
 
-    // Project Data Structure
+    // Project Data Structure with corrected user image names
     const projectsData = {
+      mirakonut: {
+        title: "Mira Konutları",
+        category: "TAMAMLANAN PRESTİJLİ KONUT",
+        location: "Yıldıztepe Mh. / Altındağ / Ankara",
+        status: "2018 Yılında Tamamlandı & Tüm Hak Sahiplerine Teslim Edildi",
+        image: "mira-konutları.jpg",
+        description: "Mira Konutları, modern şehircilik anlayışını estetik çizgilerle taçlandıran, 2018 yılında Ankara'nın silüetine kazandırdığımız en kıymetli imzalardan biridir. Konut projemiz; altın oranlı, geometrik ve lüks saçaklı girişiyle misafirlerini büyüleyici bir atmosferde karşılar. Deprem güvenliğinden taviz verilmeyen statik hesapları, birinci sınıf dış cephe yalıtımı ve konforu odak noktasına alan geniş iç planları ile sakinlerine zamansız bir yaşam alanı sunmaktadır.",
+        details: [
+          { key: "Blok / Daire Yapısı", value: "52 Seçkin Daire" },
+          { key: "Daire Tipleri", value: "3+1 ve 4+1 Geniş Seçenekler" },
+          { key: "Yapım Yılı", value: "2018" },
+          { key: "Güvenlik Özellikleri", value: "Merkezi Kamera, Güvenlikli Giriş Saçağı" },
+          { key: "Tasarım Teması", value: "Altın Sarısı Detaylar & Modern Minimalizm" }
+        ]
+      },
+      haskent: {
+        title: "Haskent Sitesi",
+        category: "TAMAMLANAN SİTE PROJESİ",
+        location: "Altındağ / Ankara",
+        status: "2018 Yılında Tamamlandı & Yaşam Başladı",
+        image: "haskent-sitesi.jpg.jpg",
+        description: "Giriş kapısından itibaren sıcak bir karşılama sunan lobi tasarımı, mermer taş kaplamalı şık resepsiyonu ve huzur veren iç mekan mimarisi ile Haskent Sitesi, sıcak bir yuvanın tüm konforunu sakinleriyle buluşturuyor. Estetik lobisi ve yönetimsel titizliğiyle dikkat çeken projede, hem geniş sosyal imkanlar hem de sağlamlığı tescilli depreme dayanıklı bir bina altyapısı bir arada sunulmuştur. Korkmaz Yapı’nın 'önce insan, sonra mimari' ilkesinin sarsılmaz örneklerinden biridir.",
+        details: [
+          { key: "İç Mimari Özellikleri", value: "Taş Kaplama Lobi, Şık Resepsiyon" },
+          { key: "Peyzaj Alanı", value: "Çocuk Oyun Parkları, Kamelyalar" },
+          { key: "Yapım Yılı", value: "2018" },
+          { key: "Malzeme Kalitesi", value: "C35 Sınıfı Beton & Birinci Sınıf İthal Mermerler" },
+          { key: "Yönetim Altyapısı", value: "7/24 Kesintisiz Jeneratör & Su Depoları" }
+        ]
+      },
       dogucaddesi: {
         title: "Doğu Caddesi Evleri",
         category: "TAMAMLANAN LÜKS KONUT",
         location: "Güneşevler / Altındağ / Ankara",
-        status: "Tamamlandı & Anahtar Teslim Yapıldı",
+        status: "2023 Yılında Tamamlandı & Anahtar Teslimi Yapıldı",
         image: "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&q=80&w=1200",
-        description: "Doğu Caddesi Projesi, modern hayatın getirdiği dinamik yaşama ayak uydurabilecek, estetik ve sağlamlığın doruk noktada olduğu bir tasarımdır. 27 yıllık tecrübemizle kurgulanan bu modern konut kompleksinde, deprem güvenliği odaklı radye temel ve yüksek mukavemetli C35 beton kullanılmıştır.",
+        description: "Zamanın ötesinde bir design çizgisiyle, sarsılmaz radye temeller üzerinde yükselen Doğu Caddesi Evleri, sakinlerine sadece bir konut değil; seçkin bir yaşam standardı sunuyor. 2023 yılında modern inşaat teknikleriyle hayat bulan proje, radye temel teknolojisi ve deprem mukavemeti maksimum seviyede tutulmuş beton sınıflarıyla inşa edilmiştir. Şehir hayatının tam merkezinde, güven dolu yarınlara açılan pencereler burada hayat buluyor.",
         details: [
-          { key: "Blok / Kat Yapısı", value: "3 Blok - 12 Kat" },
-          { key: "Daire Seçenekleri", value: "3+1, 4+1 Ultra Geniş" },
-          { key: "Yıl", value: "2023" },
+          { key: "Blok Sayısı", value: "3 Blok - 12 Kat" },
+          { key: "Daire Seçenekleri", value: "120 Lüks Konut" },
+          { key: "Yapım Yılı", value: "2023" },
           { key: "Güvenlik Donanımı", value: "7/24 Akıllı Kamera & Şifreli Geçiş" },
           { key: "Yalıtım Derecesi", value: "A Sınıfı Akustik & Isı İzolasyonu" }
         ]
@@ -531,30 +602,30 @@
         title: "Vadi Aktepe Projesi",
         category: "TAMAMLANAN REZİDANS & YAŞAM",
         location: "Aktepe / Keçiören / Ankara",
-        status: "Tamamlandı (Yaşam Başladı)",
+        status: "2023 Yılında Tamamlandı (Yaşam Başladı)",
         image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=1200",
-        description: "Vadi Aktepe, bölge halkına yeşil peyzaj ve modern bina mimarisini tek bir yapıda sunmaktadır. Konum olarak merkezi yollara çok yakın bir bölgede inşa edilen proje, lüks donatıları ve çocuk dostu oyun sahalarıyla aileler için ideal bir yatırım seçeneğidir.",
+        description: "Doğanın dinginliğini modern rezidans konforuyla harmanlayan Vadi Aktepe, geniş pencerelerinden süzülen Ankara manzarası ve üstün deprem mühendisliği detaylarıyla dikkat çekiyor. Geniş yeşil peyzaj alanları, yürüyüş yolları ve çocukların güvenle oynayabileceği oyun sahaları ile donatılmış bu proje, şehre ve yaşam standardınıza yepyeni bir soluk getirmektedir.",
         details: [
           { key: "Daire Sayısı", value: "112 Seçkin Daire" },
-          { key: "Yeşil Alan", value: "6.500 m² Rekreasyon" },
-          { key: "Yıl", value: "2024" },
-          { key: "Otopark Kapasitesi", value: "Her daireye 2 kapalı otopark" },
-          { key: "Sosyal Tesis", value: "Fitness, Çocuk Oyun Kulübü" }
+          { key: "Yeşil Alan", value: "6.500 m² Rekreasyon Alanı" },
+          { key: "Yapım Yılı", value: "2023" },
+          { key: "Otopark Kapasitesi", value: "Her Daireye 2 Kapalı Otopark" },
+          { key: "Sosyal Donatı", value: "Modern Fitness Salonu & Çocuk Kulübü" }
         ]
       },
       aycicek: {
         title: "Ayçiçek Konakları",
         category: "TAMAMLANAN SİTE PROJESİ",
         location: "Hasköy / Altındağ / Ankara",
-        status: "Tamamlandı & Tüm Hak Sahiplerine Teslim Edildi",
+        status: "2022 Yılında Tamamlandı & Tüm Hak Sahiplerine Teslim Edildi",
         image: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&q=80&w=1200",
-        description: "Ayçiçek Konakları, mahalle kültürünün samimiyetini modern mimarinin konforuyla birleştiriyor. Geniş yeşil bahçelerle çevrelenen binalarımızda, konut sahiplerinin deprem korkusundan uzak, huzurlu vakit geçirebilecekleri statik çözümler uygulanmıştır.",
+        description: "Aileniz için güvenli oyun alanları, yemyeşil yürüyüş yolları ve birinci sınıf malzeme kalitesiyle hayat bulan Ayçiçek Konakları, mahalle sıcaklığını koruyan modern bir site projesidir. Geniş yeşil bahçelerle çevrelenen binalarımızda, konut sahiplerinin deprem korkusundan uzak, huzur ve güven içinde vakit geçirebilecekleri sağlam statik çözümler uygulanmıştır.",
         details: [
-          { key: "Brüt Alanlar", value: "145 m² - 185 m² Arası" },
+          { key: "Brüt Alanlar", value: "145 m² - 185 m² Genişlik" },
           { key: "Yapı Malzemesi", value: "Depreme Dayanıklı Demir & C35 Beton" },
-          { key: "Yıl", value: "2022" },
-          { key: "Enerji Verimliliği", value: "Merkezi Pay Ölçer & Güneş Destekli Aydınlatma" },
-          { key: "Konum Advantage", value: "Metro istasyonuna 5 dk yürüme mesafesi" }
+          { key: "Yapım Yılı", value: "2022" },
+          { key: "Enerji Verimliliği", value: "Merkezi Pay Ölçer & Isı Yalıtımı" },
+          { key: "Ulaşım Kolaylığı", value: "Metro İstasyonuna 5 Dk Yürüme Mesafesi" }
         ]
       },
       korkmazprestij: {
@@ -563,13 +634,13 @@
         location: "Güneşevler / Ankara",
         status: "İnşaat Aşamasında (Satışlar Devam Ediyor)",
         image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=80&w=1200",
-        description: "Korkmaz Prestij, adımızdan aldığımız mirası geleceğin vizyonuna taşıyor. En yenilikçi akıllı ev sistemleri, enerji tasarruflu güneş panelleri altyapısı ve nefes alan iç mimari felsefesi ile bu proje, konut sahibi olmak isteyenlere yeni bir lüks standart tanımlıyor.",
+        description: "Yarının teknolojisini bugünün konfor anlayışıyla birleştiren yeni gözbebeğimiz; Korkmaz Prestij. Lansmana özel çok avantajlı ödeme planları ve kişiselleştirilebilir iç mekan tasarımlarıyla bu proje, Ankara'da lüksün ve estetiğin zirvesini temsil ediyor. Akıllı ev altyapısı, yeşil enerji entegrasyonu ve sarsılmaz radye temel üstünlüğü ile geleceğe atılmış en prestijli imzamızdır.",
         details: [
-          { key: "Kalan Kontenjan", value: "Lansmana Özel %30 Avantajlı Fiyatlar" },
+          { key: "Lansman Durumu", value: "Lansmana Özel %30 Avantajlı Fiyatlar" },
           { key: "Planlanan Teslim", value: "Aralık 2027" },
-          { key: "Yapı Tipi", value: "Çelik Destekli Prefabrik Kat Sistemleri & Radye" },
-          { key: "Donanım", value: "VRF Isıtma/Soğutma, Akıllı Ev Otomasyonu" },
-          { key: "Çevre Dostu", value: "Gri Su Geri Dönüşüm Sistemi" }
+          { key: "Yapı Sistemi", value: "Radye Temel & Güçlendirilmiş Statik" },
+          { key: "Sürdürülebilirlik", value: "Güneş Panelleri & Gri Su Geri Dönüşümü" },
+          { key: "Teknoloji", value: "Akıllı Ev Otomasyon Sistemleri" }
         ]
       }
     };
@@ -618,7 +689,7 @@
       modalContent.innerHTML = `
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
           <!-- Big Project Cover Image -->
-          <div class="lg:col-span-6 relative rounded-sm overflow-hidden h-[300px] lg:h-[500px]">
+          <div class="lg:col-span-6 relative rounded-sm overflow-hidden h-[300px] lg:h-[500px] bg-[#1f1f23]">
             <img src="${proj.image}" alt="${proj.title}" class="w-full h-full object-cover">
           </div>
           
@@ -638,7 +709,7 @@
 
             <!-- Specs Grid -->
             <div class="border-t border-white/10 pt-6">
-              <h4 class="text-[10px] tracking-widest font-semibold uppercase text-brand-muted mb-4">TEKNİK ÖZELLİKLER</h4>
+              <h4 class="text-[10px] tracking-widest font-semibold uppercase text-brand-muted mb-4">TEKNİK DETAYLAR & ÖZELLİKLER</h4>
               <ul class="space-y-3">
                 ${proj.details.map(detail => `
                   <li class="flex justify-between items-center text-xs pb-2 border-b border-white/5">
